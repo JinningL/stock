@@ -4417,25 +4417,25 @@
       "symbol": "TSLA"
     },
     {
-      "change": -0.8,
-      "change_pct": -1.73,
-      "close": 45.38,
+      "change": 0.41,
+      "change_pct": 0.89,
+      "close": 46.59,
       "date": "2026-12-22",
       "previous_close": 46.18,
       "symbol": "CRCL"
     },
     {
-      "change": -10.36,
-      "change_pct": -1.53,
-      "close": 667.63,
+      "change": -8.8,
+      "change_pct": -1.3,
+      "close": 669.19,
       "date": "2026-12-22",
       "previous_close": 677.99,
       "symbol": "QQQ"
     },
     {
-      "change": 0.51,
-      "change_pct": 0.13,
-      "close": 392.05,
+      "change": 0.62,
+      "change_pct": 0.16,
+      "close": 392.16,
       "date": "2026-12-22",
       "previous_close": 391.54,
       "symbol": "TSLA"
