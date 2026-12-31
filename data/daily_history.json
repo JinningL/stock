@@ -4559,6 +4559,30 @@
       "date": "2026-12-30",
       "previous_close": 384.24,
       "symbol": "TSLA"
+    },
+    {
+      "change": 0.59,
+      "change_pct": 1.36,
+      "close": 43.97,
+      "date": "2026-12-31",
+      "previous_close": 43.38,
+      "symbol": "CRCL"
+    },
+    {
+      "change": -6.92,
+      "change_pct": -1.03,
+      "close": 662.71,
+      "date": "2026-12-31",
+      "previous_close": 669.63,
+      "symbol": "QQQ"
+    },
+    {
+      "change": 3.21,
+      "change_pct": 0.83,
+      "close": 390.75,
+      "date": "2026-12-31",
+      "previous_close": 387.54,
+      "symbol": "TSLA"
     }
   ]
 }
